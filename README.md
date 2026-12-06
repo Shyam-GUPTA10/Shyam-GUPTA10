@@ -8,13 +8,6 @@
 
 ---
 
-<p align="center">
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6bc/giphy.gif" width="45%" />
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="45%" />
-</p>
-
----
-
 ### 🚀 About Me:
 - 🔭 I'm currently working on RxGPT & JARVIS
 - 🌱 I'm looking for help to gain some knowledge

@@ -9,8 +9,8 @@
 ---
 
 <p align="center">
-  <img src="https://i.giphy.com/media/3o7aD2saal4Zz5uT7W/giphy.gif" width="45%" />
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="45%" />
+  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6bc/giphy.gif" width="45%" />
+  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="45%" />
 </p>
 
 ---

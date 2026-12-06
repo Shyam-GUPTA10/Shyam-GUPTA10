@@ -8,6 +8,12 @@
 
 ---
 
+<p align="center">
+  <img src="https://assets.stickpng.com/images/580b57fbd9996e24bc43c04d.png" width="350" />
+</p>
+
+---
+
 ### 🚀 About Me:
 - 🔭 I'm currently working on RxGPT & JARVIS
 - 🌱 I'm looking for help to gain some knowledge

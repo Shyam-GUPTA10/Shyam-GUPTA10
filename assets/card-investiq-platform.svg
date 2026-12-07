@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="192" viewBox="0 0 464 192" font-family="monospace">
+  <rect x="1" y="1" width="462" height="190" rx="12" fill="#090f1b" stroke="#25374a"/>
+  <text x="22" y="47" fill="#57e8ff" font-size="30" font-weight="700">InvestIQ</text>
+  <text x="22" y="79" fill="#e6edf3" font-size="19" font-weight="700">Investment intelligence platform</text>
+  <text x="22" y="112" fill="#9eb4c7" font-size="17" font-weight="400">Analyzes mutual fund overlap and</text>
+  <text x="22" y="135" fill="#9eb4c7" font-size="17" font-weight="400">simulates portfolio drawdowns.</text>
+  <text x="22" y="168" fill="#63dbaa" font-size="17" font-weight="400">Next.js · TypeScript · Groq</text>
+</svg>

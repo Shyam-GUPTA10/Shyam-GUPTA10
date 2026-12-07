@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="234" viewBox="0 0 960 234" font-family="monospace">
+  <rect x="1" y="1" width="958" height="232" rx="12" fill="#090f1b" stroke="#25374a"/>
+  <text x="26" y="47" fill="#c0a5ff" font-size="23" font-weight="700">Languages</text>
+  <text x="218" y="47" fill="#e6edf3" font-size="23" font-weight="400">JavaScript · TypeScript · Python · SQL</text>
+  <text x="26" y="96" fill="#c0a5ff" font-size="23" font-weight="700">Frontend</text>
+  <text x="218" y="96" fill="#e6edf3" font-size="23" font-weight="400">React · Next.js · HTML · CSS</text>
+  <text x="26" y="145" fill="#c0a5ff" font-size="23" font-weight="700">Backend</text>
+  <text x="218" y="145" fill="#e6edf3" font-size="23" font-weight="400">Node.js · Express · FastAPI</text>
+  <text x="26" y="194" fill="#c0a5ff" font-size="23" font-weight="700">Data</text>
+  <text x="218" y="194" fill="#e6edf3" font-size="23" font-weight="400">SQLite · Prisma</text>
+</svg>

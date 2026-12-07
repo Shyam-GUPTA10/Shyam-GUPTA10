@@ -1,5 +1,5 @@
 <p align="center">
-<img src="./assets/header.svg" width="100%" align="top" alt="Shyam Gupta — full-stack developer based in Thane, Mumbai.">
+<img src="./assets/header.svg" width="100%" align="top" alt="Shyam Gupta — Full Stack Developer, Back End Developer, Love Coding 3000.">
 <img src="./assets/links-heading.svg" width="100%" align="top" alt="Links">
 <a href="https://github.com/Shyam-GUPTA10"><img src="./assets/link-github.svg" width="24%" align="top" alt="GitHub"></a><a href="https://www.linkedin.com/in/shyam-gupta-613327340"><img src="./assets/link-linkedin.svg" width="24%" align="top" alt="LinkedIn"></a><a href="https://www.instagram.com/i_amm_shyam"><img src="./assets/link-instagram.svg" width="24%" align="top" alt="Instagram"></a><a href="mailto:pg275017@gmail.com"><img src="./assets/link-email.svg" width="24%" align="top" alt="Email"></a>
 <img src="./assets/stats-heading.svg" width="100%" align="top" alt="GitHub stats">

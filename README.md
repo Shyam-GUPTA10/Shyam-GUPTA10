@@ -13,5 +13,6 @@
 <a href="https://github.com/Shyam-GUPTA10/investiq-platform/blob/master/README.md"><img src="./assets/writing-doc-1.svg" width="100%" align="top" alt="InvestIQ — Investment Intelligence Platform"></a>
 <a href="https://github.com/Shyam-GUPTA10/edutrack/blob/master/README.md"><img src="./assets/writing-edutrack.svg" width="100%" align="top" alt="EduTrack ? Tuition dashboards for staff, students, and parents."></a>
 <a href="https://github.com/Shyam-GUPTA10/bhirthday.1/blob/master/README.md"><img src="./assets/writing-birthday.svg" width="100%" align="top" alt="Birthday 1 ? Party bookings, decoration packages, and browser games."></a>
+<a href="https://github.com/bhuvaneshrn/CampusProof_IQ/blob/main/README.md"><img src="./assets/writing-campusproof-iq.svg" width="100%" align="top" alt="CampusProof IQ ? Contributor ? Placement readiness, verified evidence, and mock interviews."></a>
 <img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
 </p>

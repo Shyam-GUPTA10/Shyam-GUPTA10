@@ -1,9 +1,7 @@
 <p align="center">
   <img src="header.svg" width="100%" />
 </p>
-<p align="center">
-  <img src="stats.svg" width="100%" />
-</p>
+
 ---
 
 <p align="center">
@@ -57,11 +55,14 @@
 
 ### 📊 GitHub Stats:
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shyam-GUPTA10&theme=tokyonight" width="48%" />
-  <img src="https://streak-stats.demolab.com?user=Shyam-GUPTA10&theme=tokyonight&background=0d1117&ring=00FFFF&fire=F70000&currStreakLabel=00FFFF" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Shyam-GUPTA10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050A0F&title_color=00E5FF&text_color=E6EDF3" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shyam-GUPTA10&layout=compact&theme=tokyonight&hide_border=true&bg_color=050A0F&title_color=00E5FF&text_color=E6EDF3" width="48%" />
 </div>
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shyam-GUPTA10&theme=tokyonight" width="50%" />
+  <img src="https://streak-stats.demolab.com?user=Shyam-GUPTA10&theme=tokyonight&background=050A0F&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&hide_border=true" width="60%" />
+</div>
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shyam-GUPTA10&theme=tokyo-night&bg_color=050A0F&color=00E5FF&line=00E5FF&point=00E5FF&hide_border=true" width="100%" />
 </div>
 
 ---

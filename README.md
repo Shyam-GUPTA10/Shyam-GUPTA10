@@ -1,86 +1,23 @@
-<p align="center">
-  <img src="header.svg" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://assets.stickpng.com/images/580b57fbd9996e24bc43c04d.png" width="350" />
-</p>
-
----
-
-### 🚀 About Me:
-- 🔭 I'm currently working on RxGPT & JARVIS
-- 🌱 I'm looking for help to gain some knowledge
-- 👯 I'm currently learning RUST
-- 💬 Ask me about my projects
-- ⚡ I'm crazy about for building something
-
----
+<p align="center"><img src="header.svg" width="100%" /></p>
 
 ### ~/links
-
 <div align="center">
-  <a href="https://www.instagram.com/i_amm_shyam"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/shyam-gupta-613327340"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:pg275017@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Shyam-GUPTA10"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" /></a>
+
+[[Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/i_amm_shyam)
+[[LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shyam-gupta-613327340)
+[[Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pg275017@gmail.com)
+[[GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shyam-GUPTA10)
+
 </div>
-
----
-
-### 💻 Tech Stack:
-<div align="center">
-  <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-  <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-</div>
-
----
 
 ### ~/stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shyam-GUPTA10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050A0F&title_color=00E5FF&text_color=E6EDF3" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shyam-GUPTA10&layout=compact&theme=tokyonight&hide_border=true&bg_color=050A0F&title_color=00E5FF&text_color=E6EDF3" width="48%" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Shyam-GUPTA10&theme=tokyonight&background=050A0F&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&hide_border=true" width="60%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shyam-GUPTA10&theme=tokyo-night&bg_color=050A0F&color=00E5FF&line=00E5FF&point=00E5FF&hide_border=true" width="100%" />
-</div>
-
----
+<p align="center"><img src="stats.svg" width="100%" /></p>
 
 ### ~/contribution-city
+<p align="center"><img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" /></p>
 
-<div align="center">
-  <img src="profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
-</div>
-
----
-
-### ✍️ Random Dev Quote
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
-
----
+### ~/projects
+<p align="center">Tere best 2 repos yaha aayenge, abhi tu bana raha hai...</p>
 
 <div align="center">
   <h3>“Part of the journey is the end.” - Tony Stark</h3>

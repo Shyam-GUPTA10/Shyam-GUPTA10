@@ -9,7 +9,7 @@
 ---
 
 <p align="center">
-  <img src="https://assets.stickpng.com/images/580b57fbd9996e24bc43c04d.png" width="350" />
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTB2dzkwa2tpdDlkdmhyOXRvaDB0ZmN0Zjg3ODg2cmVrZXY2Yzg1cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wkSyGueYTnk40/giphy.gif" width="350" />
 </p>
 
 ---
@@ -50,7 +50,7 @@
   <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/android%20studio-346ac1?style=for-the-badge&logo=android%20studio&logoColor=white" />
+  <img src="https://img.shields.io/badge/android%20studio-346ac1.svg?style=for-the-badge&logo=android%20studio&logoColor=white" />
   <img src="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
   <img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
 </div>
@@ -59,11 +59,11 @@
 
 ### 📊 GitHub Stats:
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shyam-GUPTA10&show_icons=true&theme=tokyonight&bg_color=0d1117&border_color=00FFFF&title_color=00FFFF&icon_color=F70000&text_color=FFFFFF" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Shyam-GUPTA10&theme=tokyonight&background=0d1117&ring=00FFFF&fire=F70000&currStreakLabel=00FFFF" width="48%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Shyam-GUPTA10&theme=tokyonight" width="48%" />
+  <img src="https://streak-stats.demolab.com?user=Shyam-GUPTA10&theme=tokyonight&background=0d1117&ring=00FFFF&fire=F70000&currStreakLabel=00FFFF" width="48%" />
 </div>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shyam-GUPTA10&layout=compact&theme=tokyonight&bg_color=0d1117&border_color=00FFFF&title_color=00FFFF&text_color=FFFFFF" width="50%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Shyam-GUPTA10&theme=tokyonight" width="50%" />
 </div>
 
 ---
@@ -77,7 +77,7 @@
 
 ### 🏆 Top Contributor
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shyam-GUPTA10&show_icons=true&theme=tokyonight&bg_color=0d1117&border_color=00FFFF&title_color=00FFFF&icon_color=F70000&text_color=FFFFFF&hide=stars&include_all_commits=true&count_private=true" width="60%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Shyam-GUPTA10&theme=tokyonight" width="60%" />
 </div>
 <div align="center">
   <a href="https://github.com/Shyam-GUPTA10?tab=repositories">🔥 CLICK HERE TO SEE ALL MY TOP REPOS 🔥</a>

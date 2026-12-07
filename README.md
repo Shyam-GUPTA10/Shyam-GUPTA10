@@ -9,7 +9,7 @@
 ---
 
 <p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTB2dzkwa2tpdDlkdmhyOXRvaDB0ZmN0Zjg3ODg2cmVrZXY2Yzg1cyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/wkSyGueYTnk40/giphy.gif" width="350" />
+  <img src="https://assets.stickpng.com/images/580b57fbd9996e24bc43c04d.png" width="350" />
 </p>
 
 ---

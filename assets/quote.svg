@@ -23,7 +23,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font
 <path d="M16 -40V120M864 -40V120" fill="none" stroke="#e8b854" stroke-width="3" opacity=".55" filter="url(#glow)"/>
 <rect x="16" y="0" width="848" height="80" fill="#03040a"/>
 <rect x="16" y="0" width="848" height="80" fill="url(#grid)"/>
-<g class="ln" style="animation-delay:0.31s"><rect x="52" y="8" width="776" height="62" fill="#e8b854" fill-opacity=".035" stroke="#e8b854" stroke-opacity=".4"/><path d="M52 20V8H64" fill="none" stroke="#e8b854" stroke-width="2"/><text x="70" y="35" class="fg" style="font-size:16px">&#8220;No amount of money ever bought a second of time.&#8221;</text><text x="70" y="58" class="cy" style="font-size:13px">&#8212; Howard Stark</text></g>
+<g class="ln" style="animation-delay:0.31s"><rect x="52" y="8" width="776" height="62" fill="#e8b854" fill-opacity=".035" stroke="#e8b854" stroke-opacity=".4"/><path d="M52 20V8H64" fill="none" stroke="#e8b854" stroke-width="2"/><text x="440" y="36" text-anchor="middle" class="wh" font-weight="700" style="font-size:23px">&#8220;No amount of money ever bought a second of time.&#8221;</text><text x="440" y="61" text-anchor="middle" class="cy" style="font-size:15px">&#8212; Howard Stark</text></g>
 <path d="M16 0V80M864 0V80" fill="none" stroke="#e8b854" stroke-width="1.2"/>
 <g fill="none" stroke="#e8b854" stroke-width="2"></g>
 </svg>

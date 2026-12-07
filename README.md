@@ -11,8 +11,7 @@
 <img src="./assets/stack.svg" width="100%" align="top" alt="Tech stack: TypeScript, JavaScript, Python, SQL, C, C++, Node.js, Express, FastAPI, PostgreSQL, SQLite, Prisma, MongoDB, Neon DB, Supabase, React, Next.js, HTML5 and CSS.">
 <img src="./assets/writing.svg" width="100%" align="top" alt="Writing and project documentation">
 <a href="https://github.com/Shyam-GUPTA10/investiq-platform/blob/master/README.md"><img src="./assets/writing-doc-1.svg" width="100%" align="top" alt="InvestIQ — Investment Intelligence Platform"></a>
-<a href="https://github.com/Shyam-GUPTA10/hirex/blob/main/README.md"><img src="./assets/writing-doc-2.svg" width="100%" align="top" alt="HIREX — Hiring &amp; Interview System"></a>
-<a href="https://github.com/Shyam-GUPTA10/decodelabs-project3-database-integration/blob/master/README.md"><img src="./assets/writing-doc-3.svg" width="100%" align="top" alt="DecodeLabs — Database Integration"></a>
-<a href="https://github.com/Shyam-GUPTA10/Portfolio/blob/main/README.md"><img src="./assets/writing-doc-4.svg" width="100%" align="top" alt="Shyam Gupta — Developer Portfolio"></a>
+<a href="https://github.com/Shyam-GUPTA10/edutrack/blob/master/README.md"><img src="./assets/writing-edutrack.svg" width="100%" align="top" alt="EduTrack ? Tuition dashboards for staff, students, and parents."></a>
+<a href="https://github.com/Shyam-GUPTA10/bhirthday.1/blob/master/README.md"><img src="./assets/writing-birthday.svg" width="100%" align="top" alt="Birthday 1 ? Party bookings, decoration packages, and browser games."></a>
 <img src="./assets/footer.svg" width="100%" align="top" alt="Connection closed.">
 </p>

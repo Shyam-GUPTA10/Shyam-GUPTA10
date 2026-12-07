@@ -11,6 +11,6 @@
 <br>
 <a href="https://github.com/Shyam-GUPTA10/hirex"><img src="./assets/card-hirex.svg" width="49%" align="top" alt="HIREX — Hiring and interview system. Runs candidate interviews and tracks reviews and hiring decisions. Python · FastAPI · SQLite."></a><img src="./assets/card-birthday.svg" width="49%" align="top" alt="Birthday">
 <img src="./assets/stack-heading.svg" width="100%" align="top" alt="Tech stack">
-<img src="./assets/stack.svg" width="100%" align="top" alt="JavaScript, TypeScript, Python, SQL, React, Next.js, HTML, CSS, Node.js, Express, FastAPI, SQLite and Prisma.">
+<img src="./assets/stack.svg" width="100%" align="top" alt="JavaScript, TypeScript, Python, SQL, React, Next.js, HTML, CSS, Node.js, Express, FastAPI, PostgreSQL, SQLite and Prisma.">
 <img src="./assets/footer.svg" width="100%" align="top" alt="Love coding 3000.">
 </p>

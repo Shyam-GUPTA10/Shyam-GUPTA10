@@ -7,5 +7,5 @@
   <text x="26" y="145" fill="#c0a5ff" font-size="23" font-weight="700">Backend</text>
   <text x="218" y="145" fill="#e6edf3" font-size="23" font-weight="400">Node.js · Express · FastAPI</text>
   <text x="26" y="194" fill="#c0a5ff" font-size="23" font-weight="700">Data</text>
-  <text x="218" y="194" fill="#e6edf3" font-size="23" font-weight="400">SQLite · Prisma</text>
+  <text x="218" y="194" fill="#e6edf3" font-size="23" font-weight="400">PostgreSQL · SQLite · Prisma</text>
 </svg>

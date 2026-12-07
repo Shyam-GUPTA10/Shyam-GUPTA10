@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="234" viewBox="0 0 960 234" font-family="monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="285" viewBox="0 0 960 285" font-family="monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a87936" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path d="M0 0H960V285H0Z" fill="#08090c"/>
+  <path d="M0 0H960V285H0Z" fill="url(#grid)"/>
   <style>
     .role-alternate { clip-path: inset(0 100% 0 0) fill-box; }
 
@@ -18,17 +25,19 @@
       33.333%, 100% { clip-path: inset(0 100% 0 0) fill-box; }
     }
   </style>
-  <rect x="1" y="1" width="958" height="232" rx="12" fill="#090f1b" stroke="#25374a"/>
-  <path d="M1 45H959" stroke="#25374a"/>
-  <circle cx="22" cy="23" r="4" fill="#ff7485"/>
-  <circle cx="38" cy="23" r="4" fill="#ffc674"/>
-  <circle cx="54" cy="23" r="4" fill="#63dbaa"/>
-  <text x="85" y="29" fill="#9eb4c7" font-size="17" font-weight="400">shyam-gupta10@github: ~</text>
-  <text x="30" y="88" fill="#57e8ff" font-size="23" font-weight="700">$ whoami</text>
-  <text class="name" x="30" y="153" fill="#e6edf3" font-size="57" font-weight="700">Shyam Gupta</text>
-  <g fill="#9eb4c7" font-size="25">
-    <text class="role" x="32" y="202" style="--letters: 20; --delay: 1.2s">Full Stack Developer</text>
-    <text class="role role-alternate" x="32" y="202" style="--letters: 18; --delay: 5.2s">Back End Developer</text>
-    <text class="role role-alternate" x="32" y="202" style="--letters: 16; --delay: 9.2s">Love Coding 3000</text>
+  <path d="M8 285V10H952V285" fill="none" stroke="#755a2f"/>
+  <path d="M1 36V3H33M927 3H959V36" fill="none" stroke="#edc46b"/>
+  <rect x="9" y="11" width="942" height="36" fill="#1c170e"/>
+  <path d="M8 47H952" fill="none" stroke="#edc46b"/>
+  <text x="28" y="34" fill="#edc46b" font-size="14" font-weight="700">SYS://GITHUB // NODE:SHYAM</text>
+  <text x="739" y="34" fill="#edc46b" font-size="14" font-weight="400">● ONLINE</text>
+  <text x="47" y="104" fill="#edc46b" font-size="20" font-weight="400">$ whoami</text>
+  <text x="47" y="172" fill="#ffe6ac" font-size="59" font-weight="700" class="name">Shyam Gupta</text>
+  <text x="48" y="221" fill="#edc46b" font-size="21" font-weight="700">&gt;&gt;</text>
+  <g fill="#eee8df" font-size="23">
+  <text x="88" y="221" fill="#eee8df" font-size="23" font-weight="400" class="role" style="--letters: 20; --delay: 1.2s">Full Stack Developer</text>
+  <text x="88" y="221" fill="#eee8df" font-size="23" font-weight="400" class="role role-alternate" style="--letters: 18; --delay: 5.2s">Back End Developer</text>
+  <text x="88" y="221" fill="#eee8df" font-size="23" font-weight="400" class="role role-alternate" style="--letters: 16; --delay: 9.2s">Love Coding 3000</text>
   </g>
+  <text x="47" y="265" fill="#edc46b" font-size="20" font-weight="400">$</text>
 </svg>

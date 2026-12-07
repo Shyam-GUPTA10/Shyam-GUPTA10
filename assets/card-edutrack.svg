@@ -1,8 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="464" height="192" viewBox="0 0 464 192" font-family="monospace">
-  <rect x="1" y="1" width="462" height="190" rx="12" fill="#090f1b" stroke="#25374a"/>
-  <text x="22" y="47" fill="#57e8ff" font-size="30" font-weight="700">EduTrack</text>
-  <text x="22" y="79" fill="#e6edf3" font-size="19" font-weight="700">Tuition management system</text>
-  <text x="22" y="112" fill="#9eb4c7" font-size="17" font-weight="400">A full-stack application for</text>
-  <text x="22" y="135" fill="#9eb4c7" font-size="17" font-weight="400">managing tuition.</text>
-  <text x="22" y="168" fill="#63dbaa" font-size="17" font-weight="400">Node.js</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="192" viewBox="0 0 480 192" font-family="monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a87936" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path d="M0 0H480V192H0Z" fill="#08090c"/>
+  <path d="M0 0H480V192H0Z" fill="url(#grid)"/>
+  <path d="M8 0V192" fill="none" stroke="#755a2f"/>
+  <path d="M47 8H448L460 20V178H47Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M47 21V8H60M448 8L460 20" fill="none" stroke="#edc46b"/>
+  <text x="62" y="47" fill="#edc46b" font-size="30" font-weight="700">EduTrack</text>
+  <text x="62" y="79" fill="#ffe6ac" font-size="19" font-weight="700">Tuition management system</text>
+  <text x="62" y="112" fill="#a8a094" font-size="17" font-weight="400">A full-stack application for</text>
+  <text x="62" y="135" fill="#a8a094" font-size="17" font-weight="400">managing tuition.</text>
+  <text x="62" y="168" fill="#edc46b" font-size="17" font-weight="400">Node.js</text>
 </svg>

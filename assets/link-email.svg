@@ -1,4 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="232" height="60" viewBox="0 0 232 60" font-family="monospace">
-  <rect x="1" y="1" width="230" height="58" rx="12" fill="#090f1b" stroke="#25374a"/>
-  <text x="15" y="38" fill="#57e8ff" font-size="23" font-weight="700">&gt; Email</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="93" viewBox="0 0 240 93" font-family="monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a87936" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path d="M0 0H240V93H0Z" fill="#08090c"/>
+  <path d="M0 0H240V93H0Z" fill="url(#grid)"/>
+  <path d="M232 0V93" fill="none" stroke="#755a2f"/>
+  <path d="M10 9H181L193 21V73H10Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M10 22V9H23M181 9L193 21" fill="none" stroke="#edc46b"/>
+  <text x="23" y="37" fill="#edc46b" font-size="18" font-weight="700">&gt; Email</text>
+  <text x="23" y="58" fill="#a8a094" font-size="14" font-weight="400">Contact me</text>
 </svg>

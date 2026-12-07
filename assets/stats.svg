@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" font-family="monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a87936" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path d="M0 0H960V292H0Z" fill="#08090c"/>
+  <path d="M0 0H960V292H0Z" fill="url(#grid)"/>
+  <path d="M8 0V292M952 0V292" fill="none" stroke="#755a2f"/>
+  <path d="M47 5H240L252 17V95H47Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M47 18V5H60M240 5L252 17" fill="none" stroke="#edc46b"/>
+  <text x="62" y="31" fill="#a8a094" font-size="14" font-weight="400">PUBLIC REPOS</text>
+  <text x="62" y="73" fill="#edc46b" font-size="35" font-weight="700">15</text>
+  <path d="M267 5H460L472 17V95H267Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M267 18V5H280M460 5L472 17" fill="none" stroke="#edc46b"/>
+  <text x="282" y="31" fill="#a8a094" font-size="14" font-weight="400">TOTAL STARS</text>
+  <text x="282" y="73" fill="#edc46b" font-size="35" font-weight="700">0</text>
+  <path d="M487 5H680L692 17V95H487Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M487 18V5H500M680 5L692 17" fill="none" stroke="#edc46b"/>
+  <text x="502" y="31" fill="#a8a094" font-size="14" font-weight="400">FOLLOWERS</text>
+  <text x="502" y="73" fill="#edc46b" font-size="35" font-weight="700">0</text>
+  <path d="M707 5H900L912 17V95H707Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M707 18V5H720M900 5L912 17" fill="none" stroke="#edc46b"/>
+  <text x="722" y="31" fill="#a8a094" font-size="14" font-weight="400">FORKS</text>
+  <text x="722" y="73" fill="#edc46b" font-size="35" font-weight="700">1</text>
+  <path d="M47 112H325L337 124V259H47Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M47 125V112H60M325 112L337 124" fill="none" stroke="#edc46b"/>
+  <path d="M352 112H900L912 124V259H352Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M352 125V112H365M900 112L912 124" fill="none" stroke="#edc46b"/>
+  <text x="62" y="139" fill="#edc46b" font-size="14" font-weight="700">GITHUB PROFILE</text>
+  <text x="62" y="174" fill="#a8a094" font-size="16" font-weight="400">Member since</text>
+  <text x="62" y="205" fill="#ffe6ac" font-size="22" font-weight="700">March 2026</text>
+  <text x="368" y="139" fill="#edc46b" font-size="14" font-weight="700">PRIMARY LANGUAGES BY REPOSITORY</text>
+  <text x="368" y="172" fill="#ffe6ac" font-size="16" font-weight="400">JavaScript · 6</text>
+  <text x="631" y="172" fill="#ffe6ac" font-size="16" font-weight="400">TypeScript · 4</text>
+  <text x="368" y="200" fill="#a8a094" font-size="16" font-weight="400">Python · 1</text>
+  <text x="631" y="200" fill="#a8a094" font-size="16" font-weight="400">CSS · 1</text>
+  <text x="368" y="228" fill="#a8a094" font-size="16" font-weight="400">Jupyter Notebook · 1</text>
+  <text x="631" y="228" fill="#a8a094" font-size="16" font-weight="400">HTML · 1</text>
+  <text x="47" y="281" fill="#a8a094" font-size="13" font-weight="400">Public GitHub data · December 7, 2026</text>
+</svg>

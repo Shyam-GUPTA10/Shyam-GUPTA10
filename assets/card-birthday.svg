@@ -1,4 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="464" height="192" viewBox="0 0 464 192" font-family="monospace">
-  <rect x="1" y="1" width="462" height="190" rx="12" fill="#090f1b" stroke="#25374a"/>
-  <text x="22" y="105" fill="#c0a5ff" font-size="30" font-weight="700">Birthday</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="192" viewBox="0 0 480 192" font-family="monospace">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#a87936" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path d="M0 0H480V192H0Z" fill="#08090c"/>
+  <path d="M0 0H480V192H0Z" fill="url(#grid)"/>
+  <path d="M472 0V192" fill="none" stroke="#755a2f"/>
+  <path d="M20 8H421L433 20V178H20Z" fill="#15120e" stroke="#755a2f"/>
+  <path d="M20 21V8H33M421 8L433 20" fill="none" stroke="#edc46b"/>
+  <text x="35" y="105" fill="#edc46b" font-size="30" font-weight="700">Birthday</text>
 </svg>
